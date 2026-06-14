@@ -1,0 +1,530 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FFF1E0 0%, $color-bg-page 300rpx);
+  padding-bottom: 40rpx;
+}
+
+.pageInner {
+  padding: $spacing-md $page-padding;
+}
+
+.headerCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: $radius-xl;
+  padding: $spacing-xl $spacing-lg;
+  color: $color-text-white;
+  margin-bottom: $spacing-lg;
+  box-shadow: 0 8rpx 24rpx rgba(107, 62, 38, 0.2);
+}
+
+.headerTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.headerSubtitle {
+  font-size: $font-size-sm;
+  opacity: 0.85;
+  display: block;
+  margin-bottom: $spacing-md;
+}
+
+.headerEnvRow {
+  display: flex;
+  gap: $spacing-lg;
+  padding: $spacing-sm 0;
+  border-top: 1rpx solid rgba(255,255,255,0.2);
+}
+
+.envItem {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.envLabel {
+  font-size: $font-size-xs;
+  opacity: 0.7;
+}
+
+.envValue {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.selectSection {
+  margin-bottom: $spacing-lg;
+}
+
+.sectionTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTip {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  font-weight: $font-weight-normal;
+}
+
+.recipeSelectWrap {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.selectRecipe {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-lg;
+  background: $color-bg-section;
+  border-radius: $radius-lg;
+  border: 2rpx dashed $color-primary-accent;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.99);
+    opacity: 0.9;
+  }
+}
+
+.selectRecipeLeft {
+  flex: 1;
+}
+
+.selectRecipeHint {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+  display: block;
+  margin-bottom: 4rpx;
+}
+
+.selectRecipeSub {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.arrowRight {
+  width: 0;
+  height: 0;
+  border-top: 12rpx solid transparent;
+  border-bottom: 12rpx solid transparent;
+  border-left: 14rpx solid $color-primary;
+  margin-left: $spacing-sm;
+}
+
+.section {
+  margin-bottom: $spacing-lg;
+}
+
+.gaugeSection {
+  margin-bottom: $spacing-lg;
+}
+
+.inputTempWrap {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-lg;
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.tempInput {
+  flex: 1;
+  height: 88rpx;
+  background: $color-bg-hover;
+  border-radius: $radius-md;
+  padding: 0 $spacing-md;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  text-align: center;
+  border: 2rpx solid $color-border;
+}
+
+.recordBtn {
+  @include button-reset;
+  height: 88rpx;
+  padding: 0 $spacing-xl;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+
+  &:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+}
+
+.guideCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.guideTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: $spacing-xs;
+}
+
+.guideMeta {
+  display: flex;
+  gap: $spacing-md;
+  margin-bottom: $spacing-md;
+}
+
+.guideMetaItem {
+  display: flex;
+  flex-direction: column;
+  background: $color-bg-hover;
+  padding: $spacing-sm $spacing-md;
+  border-radius: $radius-md;
+}
+
+.guideMetaLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.guideMetaValue {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+}
+
+.guideDesc {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  margin-bottom: $spacing-md;
+  padding: $spacing-md;
+  background: $color-bg-section;
+  border-radius: $radius-md;
+  border-left: 6rpx solid $color-primary-accent;
+}
+
+.actionsList {
+  margin-bottom: $spacing-md;
+}
+
+.listItem {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-sm;
+  padding: $spacing-sm 0;
+}
+
+.actionNum {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.actionText {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+  line-height: $line-height-normal;
+  padding-top: 6rpx;
+  flex: 1;
+}
+
+.warningBox {
+  background: rgba(245, 124, 0, 0.08);
+  border: 2rpx solid rgba(245, 124, 0, 0.2);
+  border-radius: $radius-md;
+  padding: $spacing-md;
+}
+
+.warningItem {
+  font-size: $font-size-xs;
+  color: $color-warning;
+  display: flex;
+  align-items: flex-start;
+  gap: 8rpx;
+  padding: 4rpx 0;
+  line-height: $line-height-normal;
+
+  &::before {
+    content: '⚠';
+    flex-shrink: 0;
+  }
+}
+
+.warningCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  border-left: 8rpx solid $color-warning;
+  box-shadow: $shadow-card;
+
+  &.error {
+    border-left-color: $color-error;
+    .warnTitle { color: $color-error; }
+  }
+
+  &.critical {
+    border-left-color: $color-error;
+    background: linear-gradient(135deg, #FFF5F5 0%, $color-bg-card 100%);
+    animation: pulseWarn 1.2s ease-in-out infinite;
+    .warnTitle { color: $color-error; }
+  }
+
+  &.info {
+    border-left-color: $color-info;
+    .warnTitle { color: $color-info; }
+  }
+}
+
+@keyframes pulseWarn {
+  0%, 100% { box-shadow: 0 2rpx 12rpx rgba(198, 40, 40, 0.15); }
+  50% { box-shadow: 0 4rpx 24rpx rgba(198, 40, 40, 0.3); }
+}
+
+.warnTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  display: block;
+  margin-bottom: 8rpx;
+  color: $color-warning;
+}
+
+.warnMsg {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.warnAction {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  padding: $spacing-xs $spacing-md;
+  background: $color-bg-section;
+  border-radius: $radius-md;
+  display: inline-block;
+}
+
+.bottomBar {
+  display: flex;
+  gap: $spacing-md;
+  margin-top: $spacing-lg;
+}
+
+.btn {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-lg;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  box-shadow: 0 4rpx 12rpx rgba(107, 62, 38, 0.2);
+}
+
+.btnSecondary {
+  background: $color-bg-card;
+  color: $color-text-secondary;
+  border: 2rpx solid $color-border;
+}
+
+.btnDanger {
+  background: rgba(198, 40, 40, 0.08);
+  color: $color-error;
+  border: 2rpx solid rgba(198, 40, 40, 0.2);
+}
+
+.btnSeed {
+  background: linear-gradient(135deg, #2E7D32 0%, #388E3C 100%);
+  color: $color-text-white;
+}
+
+.analysisCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.analysisTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+  display: block;
+}
+
+.scoreCircle {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: $radius-round;
+  background: conic-gradient(#66BB6A 0% 85%, #E8F5E9 85% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.scoreCircleInner {
+  width: 144rpx;
+  height: 144rpx;
+  border-radius: $radius-round;
+  background: $color-bg-card;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.scoreValue {
+  font-size: 48rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  line-height: 1;
+}
+
+.scoreLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.crystalBars {
+  flex: 1;
+}
+
+.crystalBarRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: 8rpx 0;
+}
+
+.crystalBarLabel {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  width: 80rpx;
+  flex-shrink: 0;
+}
+
+.crystalBarWrap {
+  flex: 1;
+  height: 20rpx;
+  background: $color-bg-hover;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+
+.crystalBarFill {
+  height: 100%;
+  border-radius: 10rpx;
+  transition: width 0.4s ease;
+}
+
+.crystalBarVal {
+  font-size: $font-size-xs;
+  color: $color-text-primary;
+  font-weight: $font-weight-semibold;
+  width: 60rpx;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.analysisTop {
+  display: flex;
+  align-items: center;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-lg;
+}
+
+.suggestionList {
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 1rpx solid $color-divider;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-sm;
+  padding: $spacing-sm 0;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+
+  &::before {
+    content: '💡';
+    flex-shrink: 0;
+    margin-top: 2rpx;
+  }
+}
+
+.scoresRow {
+  display: flex;
+  gap: $spacing-md;
+  margin-top: $spacing-md;
+}
+
+.scoreCard {
+  flex: 1;
+  background: $color-bg-hover;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  text-align: center;
+}
+
+.scoreNum {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary-dark;
+  display: block;
+}
+
+.scoreName {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}

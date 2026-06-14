@@ -1,0 +1,422 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: 40rpx;
+}
+
+.pageInner {
+  padding: $spacing-md $page-padding;
+}
+
+.bannerCard {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-dark 100%);
+  border-radius: $radius-xl;
+  padding: $spacing-xl;
+  margin-bottom: $spacing-lg;
+  color: $color-text-white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8rpx 24rpx rgba(107, 62, 38, 0.28);
+}
+
+.bannerTitle {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  display: block;
+  margin-bottom: $spacing-xs;
+}
+
+.bannerSub {
+  font-size: $font-size-sm;
+  opacity: 0.85;
+  display: block;
+}
+
+.bannerBadge {
+  position: absolute;
+  top: $spacing-md;
+  right: $spacing-md;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-button;
+  background: rgba(255,255,255,0.2);
+  font-size: $font-size-xs;
+}
+
+.sectionTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-sm;
+  display: block;
+  padding-left: $spacing-sm;
+  border-left: 6rpx solid $color-primary;
+  margin-top: $spacing-md;
+}
+
+.controlCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.controlHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-sm;
+}
+
+.controlName {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.controlValue {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-primary-dark;
+}
+
+.sliderWrap {
+  padding-top: $spacing-sm;
+}
+
+.sliderRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 8rpx;
+}
+
+.riskCard {
+  border-radius: $radius-lg;
+  padding: $spacing-xl;
+  margin-bottom: $spacing-lg;
+  text-align: center;
+  box-shadow: $shadow-card;
+  border: 4rpx solid;
+}
+
+.riskLow {
+  background: linear-gradient(135deg, rgba(76,175,80,0.12) 0%, rgba(76,175,80,0.04) 100%);
+  border-color: rgba(76,175,80,0.3);
+}
+
+.riskMedium {
+  background: linear-gradient(135deg, rgba(255,152,0,0.12) 0%, rgba(255,152,0,0.04) 100%);
+  border-color: rgba(255,152,0,0.3);
+}
+
+.riskHigh {
+  background: linear-gradient(135deg, rgba(198,40,40,0.12) 0%, rgba(198,40,40,0.04) 100%);
+  border-color: rgba(198,40,40,0.3);
+}
+
+.riskCritical {
+  background: linear-gradient(135deg, rgba(156,39,176,0.12) 0%, rgba(156,39,176,0.04) 100%);
+  border-color: rgba(156,39,176,0.3);
+  animation: pulseBorder 2s ease-in-out infinite;
+}
+
+@keyframes pulseBorder {
+  0%, 100% { border-color: rgba(156,39,176,0.3); }
+  50% { border-color: rgba(156,39,176,0.6); }
+}
+
+.riskLabel {
+  font-size: $font-size-sm;
+  opacity: 0.7;
+  display: block;
+  margin-bottom: 4rpx;
+}
+
+.riskLevel {
+  font-size: 52rpx;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.riskProb {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  display: block;
+  margin-bottom: $spacing-xs;
+}
+
+.riskTime {
+  font-size: $font-size-sm;
+  opacity: 0.85;
+  display: block;
+}
+
+.riskColorLow { color: $color-success; }
+.riskColorMedium { color: $color-warning; }
+.riskColorHigh { color: $color-error; }
+.riskColorCritical { color: #7B1FA2; }
+
+.presets {
+  display: flex;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+  flex-wrap: wrap;
+}
+
+.presetChip {
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  border: 2rpx solid $color-border;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+}
+
+.presetActive {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  border-color: $color-primary;
+}
+
+.chartCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.chartTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-sm;
+  display: block;
+}
+
+.chartDesc {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  display: block;
+  margin-bottom: $spacing-md;
+}
+
+.curveBox {
+  width: 100%;
+  height: 280rpx;
+  position: relative;
+  background: $color-bg-page;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  overflow: hidden;
+}
+
+.axis {
+  position: absolute;
+  background: $color-divider;
+}
+
+.yAxis {
+  left: 60rpx;
+  top: $spacing-md;
+  bottom: $spacing-md;
+  width: 2rpx;
+}
+
+.xAxis {
+  left: 60rpx;
+  right: $spacing-md;
+  bottom: $spacing-md;
+  height: 2rpx;
+}
+
+.curveGrid {
+  position: absolute;
+  left: 60rpx;
+  right: $spacing-md;
+  top: $spacing-md;
+  bottom: $spacing-md;
+}
+
+.gridLine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 1rpx dashed rgba(107,62,38,0.1);
+}
+
+.yLabel {
+  position: absolute;
+  left: 0;
+  width: 52rpx;
+  text-align: right;
+  padding-right: 8rpx;
+  font-size: 18rpx;
+  color: $color-text-tertiary;
+  transform: translateY(-50%);
+}
+
+.xLabel {
+  position: absolute;
+  bottom: 0;
+  padding-bottom: 4rpx;
+  font-size: 18rpx;
+  color: $color-text-tertiary;
+  transform: translateX(-50%);
+}
+
+.curvePath {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.adviceList {
+  margin-top: $spacing-md;
+}
+
+.adviceItem {
+  display: flex;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  margin-bottom: $spacing-sm;
+  align-items: flex-start;
+}
+
+.adviceIcon {
+  font-size: $font-size-lg;
+  flex-shrink: 0;
+  width: 48rpx;
+  height: 48rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(107,62,38,0.08);
+  border-radius: $radius-round;
+}
+
+.adviceMain {
+  flex: 1;
+}
+
+.adviceTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: 2rpx;
+}
+
+.adviceText {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  display: block;
+  line-height: 1.5;
+}
+
+.compareRow {
+  display: flex;
+  gap: $spacing-md;
+  margin-top: $spacing-md;
+}
+
+.compareItem {
+  flex: 1;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  text-align: center;
+  border: 2rpx solid $color-border;
+  transition: all $transition-base;
+}
+
+.compareItemActive {
+  border-color: $color-primary;
+  background: linear-gradient(135deg, rgba(107,62,38,0.06) 0%, rgba(160,82,45,0.03) 100%);
+}
+
+.compareTemp {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  display: block;
+  color: $color-text-primary;
+}
+
+.compareLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  display: block;
+  margin-top: 4rpx;
+}
+
+.daysBadge {
+  display: inline-block;
+  padding: 2rpx 12rpx;
+  border-radius: $radius-button;
+  font-size: $font-size-xs;
+  margin-top: 8rpx;
+  background: rgba(107,62,38,0.1);
+  color: $color-primary;
+}
+
+.vformRow {
+  display: flex;
+  gap: $spacing-md;
+  margin-bottom: $spacing-md;
+}
+
+.vformField {
+  flex: 1;
+}
+
+.vformLabel {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  margin-bottom: 4rpx;
+  display: block;
+}
+
+.vformValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-dark;
+  display: block;
+}
+
+.warningBox {
+  padding: $spacing-md;
+  background: rgba(198,40,40,0.06);
+  border: 2rpx solid rgba(198,40,40,0.18);
+  border-radius: $radius-md;
+  margin-bottom: $spacing-md;
+}
+
+.warningTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-error;
+  margin-bottom: $spacing-xs;
+  display: block;
+}
+
+.warningText {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  line-height: 1.6;
+  display: block;
+}

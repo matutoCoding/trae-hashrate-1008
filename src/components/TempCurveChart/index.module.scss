@@ -1,0 +1,97 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.header {
+  margin-bottom: $spacing-md;
+}
+
+.title {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.legendRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.legendLineTarget {
+  width: 32rpx;
+  height: 4rpx;
+  background: repeating-linear-gradient(
+    90deg,
+    $color-primary-accent 0,
+    $color-primary-accent 8rpx,
+    transparent 8rpx,
+    transparent 14rpx
+  );
+  border-radius: 2rpx;
+}
+
+.legendLineActual {
+  width: 32rpx;
+  height: 4rpx;
+  background: $color-primary;
+  border-radius: 2rpx;
+}
+
+.legendCrystal {
+  width: 24rpx;
+  height: 16rpx;
+  background: rgba(102, 187, 106, 0.25);
+  border: 1rpx dashed $color-success-light;
+  border-radius: 4rpx;
+}
+
+.legendText {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.targetsRow {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+  flex-wrap: wrap;
+}
+
+.targetChip {
+  flex: 1;
+  min-width: 130rpx;
+  background: $color-bg-hover;
+  border-left: 6rpx solid $color-primary;
+  border-radius: $radius-sm;
+  padding: $spacing-sm $spacing-md;
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.chipLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.chipValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}

@@ -1,0 +1,323 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: 40rpx;
+}
+
+.pageInner {
+  padding: $spacing-md $page-padding;
+}
+
+.switcher {
+  display: flex;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: 6rpx;
+  margin-bottom: $spacing-md;
+  display: flex;
+}
+
+.switcherItem {
+  flex: 1;
+  padding: $spacing-sm 0;
+  text-align: center;
+  border-radius: $radius-sm;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+  transition: all $transition-base;
+}
+
+.switcherItemActive {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  box-shadow: 0 2rpx 8rpx rgba(107, 62, 38, 0.18);
+}
+
+.quickRow {
+  display: flex;
+  gap: $spacing-md;
+  margin-bottom: $spacing-md;
+}
+
+.quickMini {
+  flex: 1;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  text-align: center;
+}
+
+.quickMiniTop {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-bottom: 4rpx;
+  display: block;
+}
+
+.quickMiniVal {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.quickMiniGood { color: $color-success; }
+.quickMiniWarn { color: $color-warning; }
+.quickMiniBad { color: $color-error; }
+
+.statCards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-md;
+  margin-bottom: $spacing-lg;
+}
+
+.statCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.statCardHeader {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-sm;
+}
+
+.statCardIcon {
+  font-size: $font-size-lg;
+}
+
+.statCardLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  flex: 1;
+}
+
+.statCardValue {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  display: block;
+  color: $color-text-primary;
+}
+
+.statCardTrend {
+  font-size: $font-size-xs;
+  display: block;
+  margin-top: 4rpx;
+  color: $color-text-secondary;
+}
+
+.sectionTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-sm;
+  display: block;
+  padding-left: $spacing-sm;
+  border-left: 6rpx solid $color-primary;
+  margin-top: $spacing-md;
+}
+
+.phaseLegend {
+  display: flex;
+  gap: $spacing-md;
+  margin-bottom: $spacing-md;
+  padding: $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.legendSwatch {
+  width: 24rpx;
+  height: 24rpx;
+  border-radius: 4rpx;
+}
+
+.legendLabel {
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.historyList {
+  margin-top: $spacing-md;
+}
+
+.historyItem {
+  display: flex;
+  align-items: center;
+  padding: $spacing-md;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  margin-bottom: $spacing-sm;
+  gap: $spacing-md;
+}
+
+.historyDot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  flex-shrink: 0;
+}
+
+.historyDotHigh { background: $color-error; }
+.historyDotLow { background: $color-warning; }
+.historyDotOK { background: $color-success; }
+
+.historyMain {
+  flex: 1;
+}
+
+.historyPhase {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.historyTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.historyTemp {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-primary-dark;
+  text-align: right;
+  min-width: 120rpx;
+}
+
+.historyDelta {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  text-align: right;
+  display: block;
+  margin-top: 2rpx;
+}
+
+.historyDeltaHigh { color: $color-error; }
+.historyDeltaLow { color: $color-warning; }
+
+.presets {
+  display: flex;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+  flex-wrap: wrap;
+}
+
+.presetChip {
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  border: 2rpx solid $color-border;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+}
+
+.noSession {
+  padding: 80rpx $spacing-xl;
+  text-align: center;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+}
+
+.noSessionIcon {
+  font-size: 120rpx;
+  opacity: 0.4;
+  display: block;
+  margin-bottom: $spacing-md;
+}
+
+.noSessionTitle {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  display: block;
+  margin-bottom: $spacing-sm;
+}
+
+.noSessionBtn {
+  height: $button-height;
+  padding: 0 $spacing-xl;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  border: none;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+}
+
+.emptyState {
+  padding: 40rpx $spacing-md;
+  text-align: center;
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}
+
+.windowChart {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md;
+  margin-top: $spacing-md;
+}
+
+.windowTitle {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-sm;
+  display: block;
+}
+
+.windowBar {
+  height: 16rpx;
+  border-radius: 8rpx;
+  background: $color-bg-hover;
+  position: relative;
+  overflow: hidden;
+  margin: $spacing-sm 0;
+}
+
+.windowGood {
+  position: absolute;
+  left: 18%;
+  width: 32%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(76,175,80,0.2) 0%, $color-success 50%, rgba(76,175,80,0.2) 100%);
+  border-radius: 8rpx;
+}
+
+.windowMarker {
+  position: absolute;
+  top: -4rpx;
+  width: 6rpx;
+  height: 24rpx;
+  background: $color-primary;
+  border-radius: 3rpx;
+  transform: translateX(-50%);
+  box-shadow: 0 0 12rpx $color-primary-light;
+}
+
+.windowLabels {
+  display: flex;
+  justify-content: space-between;
+}
+
+.windowLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
